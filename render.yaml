@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: ytweb
+    runtime: docker
+    plan: free
+    envVars:
+      - key: ACCESS_TOKEN
+        generateValue: true   # 自動生成。Render の Environment 画面で確認できます
+      - key: MAX_JOBS
+        value: "2"
+      - key: MAX_MINUTES
+        value: "30"
